@@ -117,5 +117,15 @@
     "facebook": "preskočeno (probni Reel, test uvoda)",
     "vrijeme": "2026-11-29T18:14+01:00",
     "naknadno": false
+  },
+  "2026-11-29_proba-disk-c": {
+    "id": "17997769280848715",
+    "link": "https://www.instagram.com/reel/DgVV6iIhMPt/",
+    "vrsta": "reel",
+    "proba": "ne, obični Reel: {\"message\": \"Application does not have permission for this action\", \"type\": \"OAuthException\", \"code\": 10, \"error_subcode\": 2207081, \"is_transient\": false, \"error_user_title\": \"Trial Reel Not Enough Followers\", \"error_user_msg\": \"The instagram account does not meet the trial reel follower requirement",
+    "story": "preskočeno (probni Reel, test uvoda)",
+    "facebook": "preskočeno (probni Reel, test uvoda)",
+    "vrijeme": "2026-11-29T18:15+01:00",
+    "naknadno": false
   }
 }
