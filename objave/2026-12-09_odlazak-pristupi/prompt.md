@@ -7,14 +7,14 @@ Na ekranu SAMO doslovni tekst iz ovog prompta. Bez dodatnog teksta, logotipa i l
 - 1080x1920, 30 fps, prelaz 4 frejma; boje #0E1A2B / #22C3E6 / crvena #EB5757 / zelena / bijela; font Inter; oznaka @pametnija.firma gore lijevo (scene 1-5).
 - Glas: gemini-3.8-flash-tts, glas algieba, stil A iz pravila/mediji.md; po sceni jedna rečenica iz glas.txt -> materijal/pf/glas/2026-12-09_odlazak-pristupi_N.wav; obrada kao u alati/priprema.py.
 - Trajanje scene = max(plan, glas + 0.4 s) (uskladi lead=0.1, pad=0.3). Titl: cflow (2-4 riječi). Slam ulazi u 0.0 s (135 % -> 100 % za 0.18 s).
-- Fotke: 1 nova (fotke.json): AI_pf_odlazak_sto.jpg; postojeća AI_pf_serverska.jpg.
+- Fotke: 1 nova (fotke.json): AI_pf_odlazak_sto2.jpg; postojeća AI_pf_serverska.jpg.
 - Cover: kadar iz 1. sekunde. Muzika: alati/muzika.py (seed = datum).
 - Kuka: konkretan trenutak (mjesec poslije odlaska) + šta je pošlo po zlu (VPN radi) + rizik; obećanje u prve 3 s („3 koraka, isti dan“), ispunjeno u scenama 3-5.
 
 ## Scene
 
 ### Scena 1: Kuka (plan 2.2 s)
-- Slika: AI_pf_odlazak_sto.jpg, zum 100->122 %, tamno 45 %
+- Slika: AI_pf_odlazak_sto2.jpg, zum 100->122 %, tamno 45 %
 - Tekst: „VPN: aktivan“ crveno 120 px y470 (0.0 s); „30 dana poslije odlaska“ bijelo 74 px y640 (0.6 s); „3 koraka, isti dan“ tirkizno 58 px y800 (1.2 s)
 - Glas: „Kolega je otišao prije mjesec dana. Njegov VPN pristup još radi.“
 - Zvuk: alarm 0.0, whoosh 0.6

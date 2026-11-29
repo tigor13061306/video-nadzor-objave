@@ -9,14 +9,14 @@ Na ekranu SAMO doslovni tekst iz ovog prompta. Bez dodatnog teksta, logotipa i l
 - Trajanje scene = max(plan, glas + 0.4 s) (uskladi lead=0.1, pad=0.3). Glas počinje 0.1 s poslije početka scene.
 - Titl: cflow (2-4 riječi, bijelo na crnoj traci, označene riječi tirkizno).
 - Udarni tekst (slam) ulazi u 0.0 s scene sa skalom 135 % -> 100 % za 0.18 s.
-- Fotke: 2 nove (fotke.json): AI_pf_sala_sastanak.jpg, AI_pf_sastanak_laptop.jpg.
+- Fotke: 2 nove (fotke.json): AI_pf_sala_sastanak2.jpg, AI_pf_sastanak_laptop2.jpg.
 - Cover: kadar iz 1. sekunde. Muzika: alati/muzika.py (seed = datum), efekti iz animacija.sfx_sound.
 - Kuka (statistika 21.-27.11.): konkretan trenutak + šta je pošlo po zlu + posljedica; obećanje u prve 3 s („AI to zapiše umjesto vas“), ispunjeno u scenama 3-5.
 
 ## Scene
 
 ### Scena 1: Kuka (plan 2.2 s)
-- Slika: AI_pf_sala_sastanak.jpg, zum 100->122 %, tamno 45 %
+- Slika: AI_pf_sala_sastanak2.jpg, zum 100->122 %, tamno 45 %
 - Tekst: „Sastanak: ponedjeljak“ bijelo 96 px y430 (dva reda) (0.0 s); „Petak: čiji je zadatak?“ crveno 88 px y680 (0.6 s); „AI to zapiše umjesto vas“ tirkizno 58 px y850 (1.2 s)
 - Glas: „Sastanak uprave u ponedjeljak. U petak niko ne zna čiji je zadatak.“
 - Zvuk: whoosh 0.0, alarm 0.6
@@ -28,7 +28,7 @@ Na ekranu SAMO doslovni tekst iz ovog prompta. Bez dodatnog teksta, logotipa i l
 - Zvuk: pop, 3x tick
 
 ### Scena 3: Rješenje (plan 2.2 s)
-- Slika: AI_pf_sastanak_laptop.jpg, zum 105->130 %, tamno 50 %
+- Slika: AI_pf_sastanak_laptop2.jpg, zum 105->130 %, tamno 50 %
 - Tekst: „Snimak → zapisnik“ tirkizno 96 px y520; koraci „Snimak sastanka“, „Prepis“, „Zapisnik“ (od 0.4 s, svakih 0.45 s, zelena kvačica)
 - Glas: „Vještačka inteligencija od snimka sastanka napravi zapisnik.“
 - Zvuk: whoosh, 3x tick

@@ -5,7 +5,7 @@ FT = '../../materijal/pf/'; GRID = grid_bg(); GL = '../../materijal/pf/glas/2026
 T = [l.strip() for l in open('glas.txt', encoding='utf-8') if l.strip()]
 PR = ['Mail', 'ERP', 'VPN', 'Dijeljeni folderi']
 def s1(t, d):
-    im = photo_bg(FT + 'AI_pf_odlazak_sto.jpg', t, d, 1.0, 1.22, 0.5, 0.6, dark=0.45)
+    im = photo_bg(FT + 'AI_pf_odlazak_sto2.jpg', t, d, 1.0, 1.22, 0.5, 0.6, dark=0.45)
     im = slam(im, t, 0.0, 'VPN: aktivan', size=120, y=470, color=RED)
     im = slam(im, t, 0.6, '30 dana poslije odlaska', size=74, y=640)
     im = slam(im, t, 1.2, '3 koraka, isti dan', size=58, y=800, color=A, font='Inter-SemiBold.otf')

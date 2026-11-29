@@ -4,7 +4,7 @@ from glas_tajming import uskladi
 FT = '../../materijal/pf/'; GRID = grid_bg(); GL = '../../materijal/pf/glas/2026-12-07_zapisnik-sastanak_'
 T = [l.strip() for l in open('glas.txt', encoding='utf-8') if l.strip()]
 def s1(t, d):
-    im = photo_bg(FT + 'AI_pf_sala_sastanak.jpg', t, d, 1.0, 1.22, 0.5, 0.6, dark=0.45)
+    im = photo_bg(FT + 'AI_pf_sala_sastanak2.jpg', t, d, 1.0, 1.22, 0.5, 0.6, dark=0.45)
     im = slam(im, t, 0.0, 'Sastanak: ponedjeljak', size=96, y=430)
     im = slam(im, t, 0.6, 'Petak: čiji je zadatak?', size=88, y=680, color=RED)
     im = slam(im, t, 1.2, 'AI to zapiše umjesto vas', size=58, y=850, color=A, font='Inter-SemiBold.otf')
@@ -15,7 +15,7 @@ def s2(t, d):
     im = list_items(im, t, 0.3, ['Šta je odlučeno?', 'Ko to radi?', 'Do kada?'], y0=560, gap=170, every=0.4, num=False, colr=[RED, RED, RED])
     return handle_bar(cflow(im, t, d, T[1], y=1400, hl={'vlasnika.'}))
 def s3(t, d):
-    im = photo_bg(FT + 'AI_pf_sastanak_laptop.jpg', t, d, 1.05, 1.3, 0.5, 0.55, dark=0.5)
+    im = photo_bg(FT + 'AI_pf_sastanak_laptop2.jpg', t, d, 1.05, 1.3, 0.5, 0.55, dark=0.5)
     im = slam(im, t, 0.0, 'Snimak → zapisnik', size=96, y=520, color=A)
     im = steps(im, t, 0.4, ['Snimak sastanka', 'Prepis', 'Zapisnik'], y0=700, every=0.45)
     return handle_bar(cflow(im, t, d, T[2], y=1500, hl={'zapisnik.'}))
