@@ -26,6 +26,7 @@ FOTO_STIL = ("Photorealistic, like a real phone photo. Modern serious company in
              "blurred by depth of field, logos on devices blurred. No text, no logos, no brands, no faces, no license plates.")
 MAX_GLAS, MAX_FOTO = 25, 15  # budžet po pokretanju (pravila/mediji.md)
 AI_RECENICA = "Fotografije i glas su napravljeni AI alatom."
+AI_RECENICE = (AI_RECENICA, "Glas je napravljen AI alatom.")  # druga: Reel bez AI fotki (npr. proba_disk)
 AF = ("silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
       "silenceremove=stop_periods=-1:stop_duration=0.28:stop_threshold=-42dB,atempo=1.1")
 
@@ -136,7 +137,7 @@ def pripremi(ime):
     opis = open(nacrt, encoding="utf-8").read().strip() if os.path.exists(nacrt) else ""
     if not opis:
         raise RuntimeError("nema opis_nacrt.txt")
-    if AI_RECENICA not in opis:
+    if not any(r in opis for r in AI_RECENICE):
         raise RuntimeError("opis nema rečenicu '%s'" % AI_RECENICA)
     if len(re.findall(r"#\w+", opis)) > 5:
         raise RuntimeError("opis ima više od 5 hashtagova")

@@ -1,0 +1,1 @@
+Glas (Gemini TTS, glas algieba) je AI. Grafovi i animacija nacrtani kodom (alati/proba_disk.py), bez AI slika.

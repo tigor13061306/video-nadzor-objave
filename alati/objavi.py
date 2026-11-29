@@ -106,14 +106,35 @@ def objavi_folder(api, ime):
     folder = os.path.join(ROOT, "objave", ime)
     base = RAW + "objave/" + ime + "/"
     tekst = opis(folder)
+    proba = os.path.exists(os.path.join(folder, "proba.txt"))  # test uvoda: Trial Reel, bez Storyja i Facebooka
+    proba_ok, rezultat_proba = False, None
     if os.path.exists(os.path.join(folder, "video.mp4")):
         params = {"media_type": "REELS", "video_url": base + "video.mp4", "caption": tekst, "share_to_feed": "true"}
         if os.path.exists(os.path.join(folder, "cover.jpg")):
             params["cover_url"] = base + "cover.jpg"
         # AI oznaka preko API-ja (is_ai_generated); ako je API ne prihvati, objava ide bez nje (napomena je u opisu)
-        c = api.post(IG + "/media", is_ai_generated="true", **params) if os.path.exists(os.path.join(folder, "ai.txt")) else {}
-        if "id" not in c:
-            c = api.post(IG + "/media", **params)
+        ai = os.path.exists(os.path.join(folder, "ai.txt"))
+        pokusaji = []
+        if proba:  # probni Reel (Trial Reel): vide ga samo ljudi koji ne prate profil; ručno se dijeli pratiocima u aplikaciji
+            tp = {k: v for k, v in params.items() if k != "share_to_feed"}
+            tp["trial_params"] = json.dumps({"graduation_strategy": "MANUAL"})
+            if ai:
+                pokusaji.append(dict(tp, is_ai_generated="true"))
+            pokusaji.append(tp)
+        if ai:
+            pokusaji.append(dict(params, is_ai_generated="true"))
+        pokusaji.append(params)
+        c, proba_greska = {}, ""
+        for p in pokusaji:
+            c = api.post(IG + "/media", **p)
+            if "id" in c:
+                proba_ok = "trial_params" in p
+                break
+            if "trial_params" in p:
+                proba_greska = json.dumps(c.get("error", c), ensure_ascii=False)[:300]
+        if proba:
+            rezultat_proba = "da (Trial Reel)" if proba_ok else "ne, obični Reel: " + proba_greska
+            log("probni Reel:", rezultat_proba)
         vrsta, prva = "reel", "cover.jpg"
     else:
         slike = sorted(f for f in os.listdir(folder) if re.fullmatch(r"\d\d\.jpg", f))
@@ -141,7 +162,10 @@ def objavi_folder(api, ime):
         raise RuntimeError("objava: %s" % pub.get("error", pub))
     link = api.get(pub["id"], fields="permalink").get("permalink", "")
     log("objavljeno:", ime, vrsta, link)
-    return {"id": pub["id"], "link": link, "vrsta": vrsta, "prva": prva}
+    r = {"id": pub["id"], "link": link, "vrsta": vrsta, "prva": prva}
+    if proba:
+        r["proba"] = rezultat_proba
+    return r
 
 
 def story(api, ime, prva):
@@ -262,8 +286,12 @@ def main():
             greske.append("%s: %s" % (ime, e))
             log("GREŠKA", ime, e)
             break  # ne nastavljaj sa ostalim; sljedeće pokretanje pokušava ponovo
-        r["story"] = story(api, ime, r.pop("prva"))
-        r["facebook"] = facebook(ime)
+        prva = r.pop("prva")
+        if "proba" in r:
+            r["story"] = r["facebook"] = "preskočeno (probni Reel, test uvoda)"
+        else:
+            r["story"] = story(api, ime, prva)
+            r["facebook"] = facebook(ime)
         log("facebook:", r["facebook"])
         r["vrijeme"] = dt.datetime.now(ZoneInfo("Europe/Sarajevo")).isoformat(timespec="minutes")
         r["naknadno"] = not ime.startswith(danas.isoformat())
