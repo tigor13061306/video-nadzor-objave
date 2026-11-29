@@ -1,0 +1,9 @@
+Zaključak mjeseca, treći dan, a izvod iz banke se još uparuje ručno.
+
+Sistem učita izvod i za svaku uplatu sam traži fakturu u vašem ERP-u: po iznosu, kupcu i pozivu na broj. Vaš tim provjerava samo uplate koje sistem ne prepozna. (Iznosi i fakture u videu su primjer.)
+
+Želite ovo u svojoj firmi? Pišite nam u poruke.
+
+Fotografije i glas su napravljeni AI alatom.
+
+#automatizacija #digitalizacija #bih #finansije #erp
