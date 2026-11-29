@@ -1,0 +1,6 @@
+Zaključak mjeseca, treći dan. Izvod se još uparuje ručno.
+Stotine uplata, a poziv na broj je pogrešan ili prazan.
+Sistem učita izvod i za svaku uplatu traži fakturu.
+Upari je po iznosu, kupcu i pozivu na broj.
+Vaš tim provjerava samo ono što sistem ne prepozna.
+Želite ovo u svojoj firmi? Pišite nam u poruke.
