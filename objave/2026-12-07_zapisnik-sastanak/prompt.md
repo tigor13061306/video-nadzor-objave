@@ -28,7 +28,7 @@ Na ekranu SAMO doslovni tekst iz ovog prompta. Bez dodatnog teksta, logotipa i l
 - Zvuk: pop, 3x tick
 
 ### Scena 3: Rješenje (plan 2.2 s)
-- Slika: AI_pf_sastanak_laptop2.jpg, zum 105->130 %, tamno 50 %
+- Slika: AI_pf_sastanak_laptop2.jpg, zum 150->170 % na blok i spikerfon (fx 0.75, fy 0.62; logotip laptopa van kadra), tamno 50 %
 - Tekst: „Snimak → zapisnik“ tirkizno 96 px y520; koraci „Snimak sastanka“, „Prepis“, „Zapisnik“ (od 0.4 s, svakih 0.45 s, zelena kvačica)
 - Glas: „Vještačka inteligencija od snimka sastanka napravi zapisnik.“
 - Zvuk: whoosh, 3x tick

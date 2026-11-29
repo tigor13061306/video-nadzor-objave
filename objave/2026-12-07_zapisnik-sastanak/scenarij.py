@@ -15,7 +15,7 @@ def s2(t, d):
     im = list_items(im, t, 0.3, ['Šta je odlučeno?', 'Ko to radi?', 'Do kada?'], y0=560, gap=170, every=0.4, num=False, colr=[RED, RED, RED])
     return handle_bar(cflow(im, t, d, T[1], y=1400, hl={'vlasnika.'}))
 def s3(t, d):
-    im = photo_bg(FT + 'AI_pf_sastanak_laptop2.jpg', t, d, 1.05, 1.3, 0.5, 0.55, dark=0.5)
+    im = photo_bg(FT + 'AI_pf_sastanak_laptop2.jpg', t, d, 1.5, 1.7, 0.75, 0.62, dark=0.5)
     im = slam(im, t, 0.0, 'Snimak → zapisnik', size=96, y=520, color=A)
     im = steps(im, t, 0.4, ['Snimak sastanka', 'Prepis', 'Zapisnik'], y0=700, every=0.45)
     return handle_bar(cflow(im, t, d, T[2], y=1500, hl={'zapisnik.'}))
