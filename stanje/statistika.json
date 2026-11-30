@@ -1,19 +1,19 @@
 {
- "vrijeme": "2026-11-29T15:38Z",
+ "vrijeme": "2026-11-30T19:21Z",
  "objave": {
   "2026-11-21_ai-u-firmi": {
    "link": "https://www.instagram.com/reel/Df_y72ugp_r/",
    "objavljeno": "2026-11-21T09:26+01:00",
    "ig": {
-    "views": 105,
-    "reach": 98,
+    "views": 106,
+    "reach": 99,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5614,
-    "ig_reels_video_view_total_time": 606360,
+    "ig_reels_avg_watch_time": 5601,
+    "ig_reels_video_view_total_time": 610577,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
@@ -58,15 +58,15 @@
    "link": "https://www.instagram.com/reel/DgAcXTgjYV7/",
    "objavljeno": "2026-11-21T15:28+01:00",
    "ig": {
-    "views": 115,
-    "reach": 106,
+    "views": 116,
+    "reach": 107,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4629,
-    "ig_reels_video_view_total_time": 532369,
+    "ig_reels_avg_watch_time": 4612,
+    "ig_reels_video_view_total_time": 535000,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
@@ -111,15 +111,15 @@
    "link": "https://www.instagram.com/reel/DgAsUFOCC5E/",
    "objavljeno": "2026-11-21T17:47+01:00",
    "ig": {
-    "views": 132,
-    "reach": 111,
+    "views": 133,
+    "reach": 112,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 6044,
-    "ig_reels_video_view_total_time": 731366,
+    "ig_reels_avg_watch_time": 6101,
+    "ig_reels_video_view_total_time": 744387,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
@@ -165,7 +165,7 @@
    "objavljeno": "2026-11-21T19:57+01:00",
    "ig": {
     "views": 105,
-    "reach": 99,
+    "reach": 100,
     "likes": 1,
     "comments": 0,
     "shares": 0,
@@ -542,8 +542,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3377,
-    "ig_reels_video_view_total_time": 385091,
+    "ig_reels_avg_watch_time": 3358,
+    "ig_reels_video_view_total_time": 386175,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
@@ -583,12 +583,233 @@
      "views": 0
     }
    }
+  },
+  "2026-11-29_proba-disk-a": {
+   "link": "https://www.instagram.com/reel/DgVVr_VhoeK/",
+   "objavljeno": "2026-11-29T18:13+01:00",
+   "ig": {
+    "views": 129,
+    "reach": 112,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6323,
+    "ig_reels_video_view_total_time": 777851,
+    "follows": {
+     "greska": "The Media Insights API does not support the follows metric for this media product type."
+    },
+    "profile_visits": {
+     "greska": "The Media Insights API does not support the profile_visits metric for this media product type."
+    }
+   },
+   "fb": {
+    "total_video_views": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_views_unique": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_avg_time_watched": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_complete_views": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_impressions": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_10s_views": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_retention_graph": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_view_total_time": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "post": {
+     "error": {
+      "message": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+      "type": "GraphMethodException",
+      "code": 100,
+      "error_subcode": 33,
+      "fbtrace_id": "A-omKryRmBObM4Yj_k0TU_K"
+     }
+    }
+   }
+  },
+  "2026-11-29_proba-disk-b": {
+   "link": "https://www.instagram.com/reel/DgVV2crFnYR/",
+   "objavljeno": "2026-11-29T18:14+01:00",
+   "ig": {
+    "views": 121,
+    "reach": 108,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 4730,
+    "ig_reels_video_view_total_time": 572388,
+    "follows": {
+     "greska": "The Media Insights API does not support the follows metric for this media product type."
+    },
+    "profile_visits": {
+     "greska": "The Media Insights API does not support the profile_visits metric for this media product type."
+    }
+   },
+   "fb": {
+    "total_video_views": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_views_unique": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_avg_time_watched": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_complete_views": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_impressions": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_10s_views": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_retention_graph": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_view_total_time": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "post": {
+     "error": {
+      "message": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+      "type": "GraphMethodException",
+      "code": 100,
+      "error_subcode": 33,
+      "fbtrace_id": "AsRp_58VEuB1ODcy9UDqETO"
+     }
+    }
+   }
+  },
+  "2026-11-29_proba-disk-c": {
+   "link": "https://www.instagram.com/reel/DgVV6iIhMPt/",
+   "objavljeno": "2026-11-29T18:15+01:00",
+   "ig": {
+    "views": 137,
+    "reach": 126,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 3711,
+    "ig_reels_video_view_total_time": 504741,
+    "follows": {
+     "greska": "The Media Insights API does not support the follows metric for this media product type."
+    },
+    "profile_visits": {
+     "greska": "The Media Insights API does not support the profile_visits metric for this media product type."
+    }
+   },
+   "fb": {
+    "total_video_views": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_views_unique": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_avg_time_watched": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_complete_views": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_impressions": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_10s_views": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_retention_graph": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "total_video_view_total_time": {
+     "greska": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does no"
+    },
+    "post": {
+     "error": {
+      "message": "Unsupported get request. Object with ID 'preskočeno (probni Reel, test uvoda)' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+      "type": "GraphMethodException",
+      "code": 100,
+      "error_subcode": 33,
+      "fbtrace_id": "A0m_AAATMrO9iu1Tefnc-32"
+     }
+    }
+   }
+  },
+  "2026-11-30_lozinke-pristup": {
+   "link": "https://www.instagram.com/reel/DgX3kWkimq1/",
+   "objavljeno": "2026-11-30T17:48+01:00",
+   "ig": {
+    "views": 20,
+    "reach": 13,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5946,
+    "ig_reels_video_view_total_time": 83257,
+    "follows": {
+     "greska": "The Media Insights API does not support the follows metric for this media product type."
+    },
+    "profile_visits": {
+     "greska": "The Media Insights API does not support the profile_visits metric for this media product type."
+    }
+   },
+   "fb": {
+    "total_video_views": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "total_video_views_unique": {
+     "greska": "(#100) The value must be a valid insights metric"
+    },
+    "total_video_avg_time_watched": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "total_video_complete_views": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "total_video_impressions": {
+     "greska": "(#100) The value must be a valid insights metric"
+    },
+    "total_video_10s_views": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "total_video_retention_graph": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "total_video_view_total_time": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "post": {
+     "id": "2381915289244376",
+     "permalink_url": "/reel/2381915289244376/",
+     "length": 27.033,
+     "views": 0
+    }
+   }
   }
  },
  "profil": {
   "username": "pametnija.firma",
   "followers_count": 4,
-  "media_count": 11,
+  "media_count": 15,
   "id": "28085898407749791"
  }
 }
