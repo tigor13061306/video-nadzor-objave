@@ -1,0 +1,9 @@
+Stil vožnje i potrošnja svakog vozača.
+
+Eco ocjena po vozaču, naglo kočenje, prekoračenja brzine i rad u leru, evidentirani po smjeni. Uz to prednja kamera u kabini svakog kamiona.
+
+Za demonstraciju pišite nam u poruke.
+
+Glas je napravljen AI alatom. Vozila, vozači i snimci kamera u videu su simulirani (demo sistem).
+
+#voznipark #vozaci #logistika #transport #bih

@@ -1,0 +1,1 @@
+Rang lista vozača sa eco ocjenom i prednje kamere iz kabina kamiona u vožnji.

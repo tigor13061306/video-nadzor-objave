@@ -1,0 +1,1 @@
+Dashboard voznog parka sa alarmima, kazaljkama motora i akumulatora i šemom opterećenja osovina labudice.

@@ -1,0 +1,9 @@
+Cijela flota na jednoj mapi, u realnom vremenu.
+
+Za svako vozilo vidite lokaciju, brzinu, vozača, teret i trenutni status. Jedan klik i mapa prati kamion uživo. Podaci dolaze sa GPS uređaja i CAN sabirnice kamiona.
+
+Za demonstraciju pišite nam u poruke.
+
+Glas je napravljen AI alatom. Vozila u videu su simulirana (demo sistem).
+
+#voznipark #gpspracenje #logistika #transport #bih

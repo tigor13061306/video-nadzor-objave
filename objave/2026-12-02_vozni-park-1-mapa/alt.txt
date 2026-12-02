@@ -1,0 +1,1 @@
+Mapa voznog parka uživo sa kamionima po BiH i listom vozila sa brzinom, vozačem i statusom.
