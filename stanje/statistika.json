@@ -1,5 +1,5 @@
 {
- "vrijeme": "2026-12-03T07:32Z",
+ "vrijeme": "2026-12-04T14:55Z",
  "objave": {
   "2026-11-21_ai-u-firmi": {
    "link": "https://www.instagram.com/reel/Df_y72ugp_r/",
@@ -542,8 +542,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3483,
-    "ig_reels_video_view_total_time": 404080,
+    "ig_reels_avg_watch_time": 3459,
+    "ig_reels_video_view_total_time": 404708,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
@@ -635,7 +635,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "AcEWqFgbGJM7V6Cv5bb0FrX"
+      "fbtrace_id": "AvMivp9cGKmXMDhR1nXwNfo"
      }
     }
    }
@@ -691,7 +691,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "ANT6E8_Asj2gwfuolUl5NzQ"
+      "fbtrace_id": "A7se65m0gFF4esILJQkV5ir"
      }
     }
    }
@@ -747,7 +747,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "Az9KIlKNSkBIEZDPW38HZQx"
+      "fbtrace_id": "AL4-56XmpJ4TltZCT-BVLnU"
      }
     }
    }
@@ -763,8 +763,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 5759,
-    "ig_reels_video_view_total_time": 633501,
+    "ig_reels_avg_watch_time": 5714,
+    "ig_reels_video_view_total_time": 634259,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
@@ -816,8 +816,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 4257,
-    "ig_reels_video_view_total_time": 481126,
+    "ig_reels_avg_watch_time": 4201,
+    "ig_reels_video_view_total_time": 483229,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
@@ -862,15 +862,15 @@
    "link": "https://www.instagram.com/reel/Dgc2oGRum7F/",
    "objavljeno": "2026-12-02T16:16+01:00",
    "ig": {
-    "views": 121,
-    "reach": 106,
+    "views": 155,
+    "reach": 135,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 4343,
-    "ig_reels_video_view_total_time": 503903,
+    "ig_reels_avg_watch_time": 3958,
+    "ig_reels_video_view_total_time": 601623,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
@@ -922,8 +922,8 @@
     "shares": 0,
     "saved": 2,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 4579,
-    "ig_reels_video_view_total_time": 567854,
+    "ig_reels_avg_watch_time": 4450,
+    "ig_reels_video_view_total_time": 574124,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
