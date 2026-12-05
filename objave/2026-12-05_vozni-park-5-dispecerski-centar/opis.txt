@@ -1,0 +1,9 @@
+Jedna prostorija, cijela flota.
+
+Pet ekrana u dispečerskom centru: stanje flote i aktivni alarmi, rute svih kamiona, ocjena svakog vozača, detalji pojedinačnog vozila i kamera iz kabine.
+
+Za demonstraciju pišite nam u poruke.
+
+Glas i fotografija dispečerskog centra napravljeni su AI alatom. Vozila u videu su simulirana (demo sistem).
+
+#voznipark #dispecer #logistika #transport #bih

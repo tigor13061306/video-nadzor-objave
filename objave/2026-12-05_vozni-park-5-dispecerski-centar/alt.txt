@@ -1,0 +1,1 @@
+Dispečerski centar sa zidom ekrana: pregled flote, mapa ruta, rang lista vozača, detalji kamiona i kamere iz kabina.

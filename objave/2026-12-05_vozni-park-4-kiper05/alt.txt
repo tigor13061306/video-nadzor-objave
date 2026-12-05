@@ -1,0 +1,1 @@
+Dispečerski centar sa ekranima, graf temperature motora kamiona sa alarmom i tok dana vozila do servisa.
