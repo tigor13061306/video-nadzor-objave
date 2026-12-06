@@ -1,5 +1,5 @@
 {
- "vrijeme": "2026-12-05T15:41Z",
+ "vrijeme": "2026-12-06T14:27Z",
  "objave": {
   "2026-11-21_ai-u-firmi": {
    "link": "https://www.instagram.com/reel/Df_y72ugp_r/",
@@ -270,15 +270,15 @@
    "link": "https://www.instagram.com/reel/DgCrVjIjiuH/",
    "objavljeno": "2026-11-22T12:17+01:00",
    "ig": {
-    "views": 126,
-    "reach": 114,
+    "views": 127,
+    "reach": 115,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 7390,
-    "ig_reels_video_view_total_time": 901649,
+    "ig_reels_avg_watch_time": 7339,
+    "ig_reels_video_view_total_time": 902778,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
@@ -383,8 +383,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 2702,
-    "ig_reels_video_view_total_time": 270284,
+    "ig_reels_avg_watch_time": 2691,
+    "ig_reels_video_view_total_time": 271863,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
@@ -429,15 +429,15 @@
    "link": "https://www.instagram.com/reel/DgK_gnAh2iv/",
    "objavljeno": "2026-11-25T17:47+01:00",
    "ig": {
-    "views": 121,
-    "reach": 108,
+    "views": 122,
+    "reach": 109,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 1,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5106,
-    "ig_reels_video_view_total_time": 602623,
+    "ig_reels_avg_watch_time": 5052,
+    "ig_reels_video_view_total_time": 606271,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
@@ -635,7 +635,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "ApOk0mtcGLZ4c48f2wqytb5"
+      "fbtrace_id": "A4IRTi9CqVQIZMC4ii1Q_cf"
      }
     }
    }
@@ -691,7 +691,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "Aq61UJg5o6yPOM16z-gJEDJ"
+      "fbtrace_id": "AhKUPNDui5FDnxkPwxcZhPD"
      }
     }
    }
@@ -747,7 +747,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "AbljR4fG2k6V0u-yqFHLwPR"
+      "fbtrace_id": "ADDnBT29-tCQ1qxCdWFh4qQ"
      }
     }
    }
@@ -869,8 +869,8 @@
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 3958,
-    "ig_reels_video_view_total_time": 601623,
+    "ig_reels_avg_watch_time": 3940,
+    "ig_reels_video_view_total_time": 602822,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
@@ -922,8 +922,8 @@
     "shares": 0,
     "saved": 2,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 4450,
-    "ig_reels_video_view_total_time": 574124,
+    "ig_reels_avg_watch_time": 4429,
+    "ig_reels_video_view_total_time": 575870,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
@@ -963,12 +963,118 @@
      "views": 0
     }
    }
+  },
+  "2026-12-05_vozni-park-4-kiper05": {
+   "link": "https://www.instagram.com/reel/DglALPBxGnV/",
+   "objavljeno": "2026-12-05T20:13+01:00",
+   "ig": {
+    "views": 157,
+    "reach": 140,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 6455,
+    "ig_reels_video_view_total_time": 968281,
+    "follows": {
+     "greska": "The Media Insights API does not support the follows metric for this media product type."
+    },
+    "profile_visits": {
+     "greska": "The Media Insights API does not support the profile_visits metric for this media product type."
+    }
+   },
+   "fb": {
+    "total_video_views": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "total_video_views_unique": {
+     "greska": "(#100) The value must be a valid insights metric"
+    },
+    "total_video_avg_time_watched": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "total_video_complete_views": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "total_video_impressions": {
+     "greska": "(#100) The value must be a valid insights metric"
+    },
+    "total_video_10s_views": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "total_video_retention_graph": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "total_video_view_total_time": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "post": {
+     "id": "1794878159029635",
+     "permalink_url": "/reel/1794878159029635/",
+     "length": 31.4,
+     "views": 0
+    }
+   }
+  },
+  "2026-12-05_vozni-park-5-dispecerski-centar": {
+   "link": "https://www.instagram.com/reel/DglAaKBpoiv/",
+   "objavljeno": "2026-12-05T20:15+01:00",
+   "ig": {
+    "views": 144,
+    "reach": 129,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 2,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 4712,
+    "ig_reels_video_view_total_time": 655095,
+    "follows": {
+     "greska": "The Media Insights API does not support the follows metric for this media product type."
+    },
+    "profile_visits": {
+     "greska": "The Media Insights API does not support the profile_visits metric for this media product type."
+    }
+   },
+   "fb": {
+    "total_video_views": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "total_video_views_unique": {
+     "greska": "(#100) The value must be a valid insights metric"
+    },
+    "total_video_avg_time_watched": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "total_video_complete_views": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "total_video_impressions": {
+     "greska": "(#100) The value must be a valid insights metric"
+    },
+    "total_video_10s_views": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "total_video_retention_graph": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "total_video_view_total_time": {
+     "greska": "(#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)"
+    },
+    "post": {
+     "id": "2362161691203368",
+     "permalink_url": "/reel/2362161691203368/",
+     "length": 48,
+     "views": 0
+    }
+   }
   }
  },
  "profil": {
   "username": "pametnija.firma",
-  "followers_count": 5,
-  "media_count": 22,
+  "followers_count": 6,
+  "media_count": 24,
   "id": "28085898407749791"
  }
 }
