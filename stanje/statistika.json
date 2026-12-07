@@ -1,5 +1,5 @@
 {
- "vrijeme": "2026-12-06T15:43Z",
+ "vrijeme": "2026-12-07T19:43Z",
  "objave": {
   "2026-11-21_ai-u-firmi": {
    "link": "https://www.instagram.com/reel/Df_y72ugp_r/",
@@ -635,7 +635,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "A3mm8_CAs_VJBSJrfOnMXnP"
+      "fbtrace_id": "ACiDFamxsDBP-hjrFTlms5p"
      }
     }
    }
@@ -691,7 +691,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "AeQmn2EyilT6yS7-jPUOPM9"
+      "fbtrace_id": "AdyN2o_7HaEKksd1yNlwVVh"
      }
     }
    }
@@ -747,7 +747,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "AeAER1g-WsXjLHeD-apvaw1"
+      "fbtrace_id": "Aornavkx0NprwiYmGi_ZONC"
      }
     }
    }
@@ -968,15 +968,15 @@
    "link": "https://www.instagram.com/reel/DglALPBxGnV/",
    "objavljeno": "2026-12-05T20:13+01:00",
    "ig": {
-    "views": 158,
-    "reach": 142,
+    "views": 159,
+    "reach": 143,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6406,
-    "ig_reels_video_view_total_time": 973791,
+    "ig_reels_avg_watch_time": 6336,
+    "ig_reels_video_view_total_time": 975840,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
@@ -1021,15 +1021,15 @@
    "link": "https://www.instagram.com/reel/DglAaKBpoiv/",
    "objavljeno": "2026-12-05T20:15+01:00",
    "ig": {
-    "views": 145,
-    "reach": 129,
+    "views": 146,
+    "reach": 131,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 2,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 4712,
-    "ig_reels_video_view_total_time": 655095,
+    "ig_reels_avg_watch_time": 4625,
+    "ig_reels_video_view_total_time": 666073,
     "follows": {
      "greska": "The Media Insights API does not support the follows metric for this media product type."
     },
