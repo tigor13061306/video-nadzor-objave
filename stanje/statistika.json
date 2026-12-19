@@ -1,5 +1,5 @@
 {
- "vrijeme": "2026-12-18T12:53Z",
+ "vrijeme": "2026-12-19T12:18Z",
  "objave": {
   "2026-11-21_ai-u-firmi": {
    "link": "https://www.instagram.com/reel/Df_y72ugp_r/",
@@ -635,7 +635,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "AWsunLxEz3ADepsAxHArJpu"
+      "fbtrace_id": "AQuwJCJidxDuV9te8Qt49QK"
      }
     }
    }
@@ -691,7 +691,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "A5-t2rMFv1RQHiyPpafgGQ4"
+      "fbtrace_id": "APZTVOsZTUhbgMz0tGTjdt5"
      }
     }
    }
@@ -747,7 +747,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "ADdmcylzOo8xwCjaS9JvQik"
+      "fbtrace_id": "APZkFPNAtA8ilXVeIOmo9gI"
      }
     }
    }
@@ -960,7 +960,7 @@
      "id": "1653944726181010",
      "permalink_url": "/reel/1653944726181010/",
      "length": 20,
-     "views": 0
+     "views": 1
     }
    }
   },
@@ -1013,7 +1013,7 @@
      "id": "1794878159029635",
      "permalink_url": "/reel/1794878159029635/",
      "length": 31.4,
-     "views": 0
+     "views": 1
     }
    }
   },
@@ -1066,7 +1066,7 @@
      "id": "2362161691203368",
      "permalink_url": "/reel/2362161691203368/",
      "length": 48,
-     "views": 0
+     "views": 1
     }
    }
   }
