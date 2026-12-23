@@ -1,5 +1,5 @@
 {
- "vrijeme": "2026-12-22T14:09Z",
+ "vrijeme": "2026-12-23T13:54Z",
  "objave": {
   "2026-11-21_ai-u-firmi": {
    "link": "https://www.instagram.com/reel/Df_y72ugp_r/",
@@ -635,7 +635,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "A4QP-2r2TFOd_CV3nvyEczs"
+      "fbtrace_id": "A5H4M5yegApiNfvZrFAesqf"
      }
     }
    }
@@ -691,7 +691,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "AWZEBwYIn86ZvbWqZ97q9jh"
+      "fbtrace_id": "AFS-aG104M1Vppw8sNwyn2F"
      }
     }
    }
@@ -747,7 +747,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "A4saTDSoEWSYFC2A9U6nU5e"
+      "fbtrace_id": "AkPfhbDGJlx9OZy3GmJvhJ0"
      }
     }
    }
@@ -1074,7 +1074,7 @@
  "profil": {
   "username": "pametnija.firma",
   "followers_count": 6,
-  "media_count": 22,
+  "media_count": 21,
   "id": "28085898407749791"
  }
 }
