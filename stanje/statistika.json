@@ -1,5 +1,5 @@
 {
- "vrijeme": "2026-12-28T16:47Z",
+ "vrijeme": "2026-12-29T15:06Z",
  "objave": {
   "2026-11-21_ai-u-firmi": {
    "link": "https://www.instagram.com/reel/Df_y72ugp_r/",
@@ -635,7 +635,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "A1xi5Boln0xoZM46TCKlHuS"
+      "fbtrace_id": "AVquYXn9TpvchtmMWXgdQ-G"
      }
     }
    }
@@ -691,7 +691,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "AEdPfyw9VKwyfP861sWaZNm"
+      "fbtrace_id": "A0UtuE32MSgObD46khWVZtd"
      }
     }
    }
@@ -747,7 +747,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "AWyVKM36Gs5Jr1Dyuj_1Yh_"
+      "fbtrace_id": "AlW1R5H1sBd8s3dUtDkyibR"
      }
     }
    }
